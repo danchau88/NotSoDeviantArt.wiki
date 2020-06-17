@@ -80,3 +80,4 @@ Welcome to the NotSoDeviantArt wiki!
 | `subject`       | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+
