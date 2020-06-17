@@ -29,7 +29,7 @@ Welcome to the NotSoDeviantArt wiki!
 | `id`            | integer       | not null, primary key          |
 | `user_id`       | integer       | not null, indexed, foreign_key |
 | `body`          | text          | not null                       |
-| `artwork_id`    | integer       | not null, indexed, foreign_key |
+| `deviation_id`  | integer       | not null, indexed, foreign_key |
 | `parent_id`     | integer       | optional                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
@@ -48,7 +48,7 @@ Welcome to the NotSoDeviantArt wiki!
 | --------------- |:-------------:| ------------------------------:|
 | `id`            | integer       | not null, primary key          |
 | `user_id`       | integer       | not null, indexed, foreign_key |
-| `artwork_id`    | integer       | not null, indexed, foreign_key |
+| `deviation_id`  | integer       | not null, indexed, foreign_key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
@@ -66,7 +66,7 @@ Welcome to the NotSoDeviantArt wiki!
 | --------------- |:-------------:| ------------------------------:|
 | `id`            | integer       | not null, primary key          |
 | `user_id`       | integer       | not null, indexed, foreign_key |
-| `artwork_id`    | integer       | not null, indexed, foreign_key |
+| `deviation_id`  | integer       | not null, indexed, foreign_key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
