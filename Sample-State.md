@@ -7,20 +7,12 @@
         username: "dchau",
         email: "dchau@gmail.com",
         title: "Hobby Doodler",
-        views: 5000,
-        watchers: 2350,
-        favorites: [2],
-        deviationIds: [1, 3]
       },
       2: {
         id: 2,
         username: "carlosbuttonup",
         email: "carlos_wears_buttonups@gmail.com",
         title: "Wearer of many shirts",
-        views: 9999,
-        watchers: 25,
-        favorites: [1, 3],
-        deviationIds: [2]
       }
 		},
     deviations: {
@@ -58,19 +50,15 @@
     comments: {
       1: {
         id: 1,
-        userId: 2,
+        authorId: 2,
         deviationId: 1,
-        likes: 100,
         body: "Those are the cleanest vans on the block!",
-        childCommentIds: [2]
       },
       2: {
         id: 2,
-        userId: 1,
+        authorId: 1,
         deviationId: 2,
-        likes: 99,
         body: "I wish he could wear that for me every day.",
-        childCommentIds: [1]
       }
     },
     childComments: {
@@ -78,14 +66,12 @@
         id: 1,
         parentId: 1,
         authorId: 2,
-        likes: 30,
         body: "Shine bright like a diamond"
       },
       2: {
         id: 2,
         parentId: 2,
         authorId: 1,
-        likes: 25
         body: "I am human, humans are not perfect"
       }
     },
@@ -105,17 +91,22 @@
       1: {
         id: 1,
         watcherId: 1,
-        artistIds: [1,2]
+        artistId: 1
       },
       2: {
         id: 2,
-        watcherId: 2,
-        artistIds: [1]
+        watcherId: 1,
+        artistId: 2
       },
       3: {
         id: 3,
+        watcherId: 2,
+        artistId: 1
+      },
+      4: {
+        id: 4,
         watcherId: 3,
-        artistIds: [2]
+        artistId: 2
       }
     },
     views: {
@@ -133,35 +124,35 @@
     commentLikes: {
       1: {
         id: 1,
-        userId: 1,
+        authorId: 1,
         commentId: 2
       },
       2: {
         id: 2,
-        userId: 2,
+        authorId: 2,
         commentId: 2
       },
       3: {
         id: 3,
-        userId: 1,
+        authorId: 1,
         commentId: 1
       }
     },
     childCommentLikes: {
       1: {
         id: 1,
-        userId: 1,
-        childCommentId: 2
+        authorId: 1,
+        parentId: 2
       },
       2: {
         id: 2,
-        userId: 2,
-        childCommentId: 2
+        authorId: 2,
+        parentId: 2
       },
       3: {
         id: 3,
-        userId: 2,
-        childCommentId: 1
+        authorId: 2,
+        parentId: 1
       }
     },
     views: {
