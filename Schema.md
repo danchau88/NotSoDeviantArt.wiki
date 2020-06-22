@@ -6,12 +6,13 @@ Welcome to the NotSoDeviantArt wiki!
 | `id`              | integer       | not null, primary key      |
 | `username`        | string        | not null, indexed, unique  |
 | `email`           | string        | not null, indexed, unique  |
-| `title`           | string        | (optional)                 |
+| `DOB`             | date          | not null                   |
 | `session_token`   | string        | not null, indexed, unique  |
 | `password_digest` | string        | not null                   |
 | `created_at`      | datetime      | not null                   |
 | `updated_at`      | datetime      | not null                   |
 | `views`(optional) | integer       | not null                   |
+| `title`(optional) | string        | (optional)                 |
 
 ## **`deviations`**
 |    column name    |   data type   |           details              |  
