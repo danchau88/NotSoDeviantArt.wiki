@@ -27,18 +27,19 @@ Welcome to the NotSoDeviantArt wiki!
 |   column name   |   data type   |            details             |  
 | --------------- |:-------------:| ------------------------------:|
 | `id`            | integer       | not null, primary key          |
-| `user_id`       | integer       | not null, indexed, foreign_key |
+| `author_id`     | integer       | not null, indexed, foreign_key |
 | `body`          | text          | not null                       |
 | `deviation_id`  | integer       | not null, indexed, foreign_key |
 | `parent_id`     | integer       | optional                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-## **`comment likes`**
+## **`likes`**
 |   column name   |   data type   |            details             |  
 | --------------- |:-------------:| ------------------------------:|
 | `id`            | integer       | not null, primary key          |
 | `user_id`       | integer       | not null, indexed, foreign_key |
+| `deviation_id`  | integer       | not null, indexed, foreign_key |
 | `comment_id`    | integer       | not null, indexed, foreign_key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
