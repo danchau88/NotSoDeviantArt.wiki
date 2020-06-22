@@ -21,13 +21,11 @@
 * `DELETE /api/deviations/:id`
 
 ### `comments`
-(what about the author_id?)
-* `POST /api/deviation_id/comments` 
-* `PATCH /api/deviation_id/comments/:id` 
-* `DELETE /api/deviation_id/comments/:id` 
+* `POST /api/deviations/:deviation_id/comments` 
+* `PATCH /api/deviations/:deviation_id/comments/:id` 
+* `DELETE /api/deviations/:deviation_id/comments/:id` 
 
 ### `favorites` 
-(not sure on this)
 * `POST /api/users/:user_id/favorites`
 * `DELETE /api/users/:user_id/favorites/:id`
 
@@ -40,7 +38,7 @@
 * `DELETE /api/comments/:comment_id/likes` 
 
 ### `notes` 
-* `POST /api/notes` 
+* `POST /api/users/:user_id/notes` 
 * `PATCH /api/notes/:id` 
 * `DELETE /api/notes/:id` 
  
