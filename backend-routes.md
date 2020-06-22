@@ -7,8 +7,7 @@
 ### `users`
 * `GET /api/users`
 * `POST /api/users`
-* `SHOW /api/users/:id` 
-* `DELETE /api/users/:id` 
+* `DELETE /api/users/:id` --(optional: only for the user them-self) 
 
 ### `session`
 * `POST /api/session`
@@ -22,31 +21,25 @@
 * `DELETE /api/deviations/:id`
 
 ### `comments`
-* `GET /api/deviations/:deviation_id/comments` (do we have to include the deviation the comments are on?)
-* `GET /api/comments/:id` 
-* `POST /api/comments` 
-* `PATCH /api/comments/:id` 
-* `DELETE /api/comments/:id` 
+(what about the author_id?)
+* `POST /api/deviation_id/comments` 
+* `PATCH /api/deviation_id/comments/:id` 
+* `DELETE /api/deviation_id/comments/:id` 
 
-### `favorites`
-* `GET /api/users/:user_id/favorites`
-* `GET /api/users/:user_id/favorites/:id` (I don't know if I need this yet)
+### `favorites` 
+(not sure on this)
 * `POST /api/users/:user_id/favorites`
-* `DELETE /api/users/:user_id/favorites/:id` (not sure on the :id for this)
+* `DELETE /api/users/:user_id/favorites/:id`
 
 ### `watchers`
-* `GET /api/users/:user_id/watchers` - gets all watchers a user has
-* `POST /api/users/:user_id/watchers` - watch a user? (not sure on this)
-* `DELETE /api/users/:user_id/watchers` - remove watchers or unwatch? (not sure on this)
+* `POST /api/users/:user_id/watchers` 
+* `DELETE /api/users/:user_id/watchers` 
 
 ### `likes`
 * `POST /api/comments/:comment_id/likes`
 * `DELETE /api/comments/:comment_id/likes` 
 
 ### `notes` 
-(not completely sure how this works honestly)
-* `GET /api/users/:user_id/favorites`
-* `GET /api/notes/:id` 
 * `POST /api/notes` 
 * `PATCH /api/notes/:id` 
 * `DELETE /api/notes/:id` 
