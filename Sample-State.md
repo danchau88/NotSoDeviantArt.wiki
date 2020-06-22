@@ -6,15 +6,15 @@
         id: 1,
         username: "dchau",
         email: "dchau@gmail.com",
-        title: "Hobby Doodler",
+        title: "Hobby Doodler", (optional)
       },
       2: {
         id: 2,
         username: "carlosbuttonup",
         email: "carlos_wears_buttonups@gmail.com",
-        title: "Wearer of many shirts",
+        title: "Wearer of many shirts", (optional)
       }
-		},
+    },
     deviations: {
       1: {
         id: 1,
