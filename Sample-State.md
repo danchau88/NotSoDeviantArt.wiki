@@ -21,30 +21,24 @@
         title: "Daniel's white vans",
         description: "The legendary white vans that have passed over (thankfully)",
 	artist_id: 1,
-        views: 3500,
-        commentIds: [],
-        favoriteCount: 69,
-        imageUrl: ""
+        views: 3500, (additional content)
+        favoriteCount: 25
       },
       2: {
         id: 2,
         title: "My favorite shirt",
         description: "The shirt I wear every lecture for Chau",
         artist_id: 2,
-        views: 9999,
-        commentIds: [],
-        favoriteCount: 25,
-        imageUrl: ""
+        views: 9999, (additional content)
+        favoriteCount: 25
       }
       3: {
         id: 3,
         title: "In memory of Carlos Lecture",
         description: "The day I wore a button-up shirt for Carlos and he was not present for lecture",
         artist_id: 1,
-        views: 4500,
-        commentIds: [1],
-        favoriteCount: 42,
-        imageUrl: ""
+        views: 4500, (additional content)
+        favoriteCount: 42
       }
     },
     comments: {
@@ -61,7 +55,7 @@
         body: "I wish he could wear that for me every day.",
       }
     },
-    childComments: {
+    replies: {
       1: {
         id: 1,
         parentId: 1,
@@ -109,49 +103,50 @@
         artistId: 2
       }
     },
+   (bonus feature: views)
     views: {
       1: {
         id: 1,
-        userId: 1,
+        viewerId: 1,
         deviationId: 2
       },
       2: {
         id: 2,
-        userId: 2,
+        viewerId: 2,
         deviationId: 1
       },
     },
     commentLikes: {
       1: {
         id: 1,
-        authorId: 1,
+        likerId: 1,
         commentId: 2
       },
       2: {
         id: 2,
-        authorId: 2,
+        likerId: 2,
         commentId: 2
       },
       3: {
         id: 3,
-        authorId: 1,
+        likerId: 1,
         commentId: 1
       }
     },
-    childCommentLikes: {
+    replyLikes: {
       1: {
         id: 1,
-        authorId: 1,
+        likerId: 1,
         parentId: 2
       },
       2: {
         id: 2,
-        authorId: 2,
+        likerId: 2,
         parentId: 2
       },
       3: {
         id: 3,
-        authorId: 2,
+        likerId: 2,
         parentId: 1
       }
     },
@@ -172,6 +167,7 @@
         deviation_id: 3
       }
     },
+   (bonus content: notes)
     notes: {
       1: {
         id: 1,
