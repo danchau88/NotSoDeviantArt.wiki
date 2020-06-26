@@ -11,7 +11,7 @@
 
 ### `session`
 * `POST /api/session`
-* `DELETE /api/session` (is this supposed to be ruby snake-cased?)
+* `DELETE /api/session`
 
 ### `deviations`
 * `GET /api/deviations` 
