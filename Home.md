@@ -1,7 +1,7 @@
 ## NotSoDeviantArt Design Documents
 Where only your imagination is the limit and **Carlos** is advising!
 
-[NotSoDeviantArt Link](https://github.com/danchau88/NotSoDeviantArt/wiki/Home/) (--not here yet though)
+[NotSoDeviantArt Link](https://not-so-deviant-art.herokuapp.com/#/)
 * [MVP List](https://github.com/danchau88/NotSoDeviantArt/wiki/mvp-list)
 * [Schema](https://github.com/danchau88/NotSoDeviantArt/wiki/Schema)
 * [Sample State](https://github.com/danchau88/NotSoDeviantArt/wiki/Sample-State)
