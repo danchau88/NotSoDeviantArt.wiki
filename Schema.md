@@ -24,6 +24,7 @@ Welcome to the NotSoDeviantArt wiki!
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 | `views`(optional) | integer       | not null                       |
+* Users has_many deviations through `artist_id`. 
 
 ## **`comments`**
 |   column name   |   data type   |            details             |  
@@ -35,6 +36,8 @@ Welcome to the NotSoDeviantArt wiki!
 | `parent_id`     | integer       | optional                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+* Users have many comments through `author_id`.
+* Deviations have many comments though `deviation_id`.
 
 ## **`likes`**
 |   column name   |   data type   |            details             |  
@@ -44,6 +47,9 @@ Welcome to the NotSoDeviantArt wiki!
 | `likeable_type` | string        | not null, indexed, foreign_key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+* Polymorphic association for deviations and comments.
+* Likes are administered by through-association to users as `liker_id`.
+* Can like deviations and comments.
 
 ## **`favorites`**
 |   column name   |   data type   |            details             |  
@@ -53,6 +59,8 @@ Welcome to the NotSoDeviantArt wiki!
 | `deviation_id`  | integer       | not null, indexed, foreign_key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+* Users can favorite deviations through `user_id`.
+* Deviations can be marked as a favorite through `deviation_id`.
 
 ## **`watchers`**
 |   column name   |   data type   |            details             |  
@@ -62,6 +70,7 @@ Welcome to the NotSoDeviantArt wiki!
 | `artist_id`     | integer       | not null, indexed, foreign_key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+* Users can watch their favorite artist (another user) through `watcher_id` : `artist_id`.
 
 (bonus/optional: notes)
 ## **`notes`**
@@ -74,4 +83,5 @@ Welcome to the NotSoDeviantArt wiki!
 | `subject`       | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+* Users will be able to send notes to other users through `sender_id` : `recipient_id`.
 
